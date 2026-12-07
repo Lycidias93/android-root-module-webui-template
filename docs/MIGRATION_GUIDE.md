@@ -226,3 +226,7 @@ verification rules. If the consumer uses a custom launcher, add the fixed
 Do not implement a parallel `ksu.exec` adapter for status/config/actions/jobs.
 The embedded host is only a launch transport; after redirect, the existing
 loopback server remains the single privileged API boundary.
+
+## Adopting Core v0.7.2
+
+Follow the [Core synchronization](CORE_SYNC.md) requirements for the complete 0.6.2–0.7.2 delta. Preserve the native mobile focus behavior and per-editor Save controls, verify Android boolean parsing in module-owned adapters, and exercise the real Action and supported embedded launch paths. For enabled inventory views, verify active-view refresh and stale-response rejection after browser resume. For optional notifications, follow [NTFY_NOTIFICATIONS_V1.md](NTFY_NOTIFICATIONS_V1.md); keep provider credentials private and do not enable notifications implicitly. Existing consumer releases remain on their accepted pins until a new candidate is rebuilt and accepted.
