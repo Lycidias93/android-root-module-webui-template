@@ -226,3 +226,7 @@ For a bounded private request file, extract the scalar token without regex alter
 ## Standardized ntfy lifecycle notifications
 
 Use Core 0.7.0 for reusable secret-safe ntfy transport. Keep provider/status/test mechanics in core and domain lifecycle/message semantics in the consumer. Prefer reusing an already-authorized private ntfy config via the allowlisted loader rather than duplicating secrets, and test transport with a fake/loopback endpoint.
+
+## Follow-up design review — AshLooper v10.1
+
+Reviewed design reference: `RipperHybrid/AshLooper@5786b9f7140bf15b84b2c4e51bcd7b99c4b2ad58` (no code or assets imported). Preserve real operation results and domain validation through the existing typed adapter contract. A possible future reusable log-download UX should use bounded, redacted, declared output through the authenticated loopback API or browser-local handling, never a shell-built path or an unrestricted filesystem API. This is a design item, not an implemented Core 0.7.2 feature. Watchdog process policy, whitelist changes, device repair and configuration limits remain module-specific.

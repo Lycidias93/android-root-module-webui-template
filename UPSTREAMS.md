@@ -50,3 +50,15 @@ dependencies.
 
 Do not import assets, fonts, generated bundles or dependencies with an
 undocumented or incompatible license.
+
+## Upstream review — 2026-12-07
+
+The provenance pins above record the sources actually used for design/implementation, not a floating default branch. The following newer heads were assessed against those pins for the Core 0.7.2 release; no code or assets were imported in this review.
+
+| Upstream | Reviewed head | Disposition |
+|---|---|---|
+| `KOWX712/ksu-webui-demo` | `7fc2b72f3b96c22aa4818bb1f288a7d3579f4e6a` | Six commits; new KernelSU package-manager/file APIs and demo packaging are outside the bootstrap-only typed loopback boundary. No import. |
+| `barsikus007/ksu-webui-module-template` | `22225413223d12cd42a25b4ea4695376af41e8df` | Three commits; Nix development/package layout, banner and CI changes. Existing template already uses module/ layout; no managed core change required. |
+| `RipperHybrid/AshLooper` | `5786b9f7140bf15b84b2c4e51bcd7b99c4b2ad58` | Three commits; watchdog/domain configuration stays upstream-specific. Truthful operation status and safe bounded export remain design-only patterns; no GPL code, CGI execution or unrestricted file API is adopted. See [pattern library](docs/PATTERN_LIBRARY.md). |
+
+The other four external reference HEADs matched their existing pins in this review. A reviewed head is distinct from an adopted-source provenance pin; CREDITS and NOTICE continue to identify the actual contributing source revisions.
